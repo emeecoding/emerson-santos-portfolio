@@ -1,0 +1,80 @@
+@import url("header.css");
+@import url("about.css");
+@import url("formacao.css");
+@import url("portfolio.css");
+@import url("contato.css");
+@import url("footer.css");
+
+@font-face {
+  font-family: Ruckle;
+  src: url(../fonts/Ruckle.ttf);
+}
+@font-face {
+  font-family: Poppins;
+  src: url(../fonts/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: PoppinsBold;
+  src: url(../fonts/Poppins-ExtraBold.ttf);
+}
+
+:root {
+  --color-primary: #5b5599;
+  --color-white: #ffffff;
+  --color-black: #111;
+
+  --bg: var(--color-white);
+  --text: var(--color-black);
+  --surface: #f5f5f5;
+
+  --card-border: rgba(0, 0, 0, 0.1);
+  --overlay: rgba(0, 0, 0, 0.6);
+
+  --card-bg: #f9f9f9;
+  --card-border: #ddd;
+  --card-text: #555;
+  --card-title: #333;
+  --check-color: #007bff;
+
+  --footer-bg: #5b5599;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Poppins;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+body.dark {
+  --bg: var(--color-black);
+  --text: var(--color-white);
+  --surface: #1a1a1a;
+
+  --card-border: rgba(255, 255, 255, 0.1);
+  --overlay: rgba(0, 0, 0, 0.8);
+
+  --card-bg: #1a1a1a;
+  --card-border: rgba(255, 255, 255, 0.1);
+  --card-text: #ccc;
+  --card-title: #fff;
+  --check-color: #4dabf7;
+}
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+section {
+  width: 80%;
+}

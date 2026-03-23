@@ -1,0 +1,103 @@
+#about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  gap: 20px; /* espaço entre elementos */
+}
+
+/* título */
+#about .about-title {
+  font-size: var(--title);
+  text-transform: uppercase;
+  font-family: PoppinsBold;
+  color: var(--color-white);
+  background-color: var(--color-primary);
+  max-width: 350px;
+  text-align: center;
+  border-radius: 30px 0 30px 0;
+  margin-bottom: 30px;
+  padding: 10px;
+}
+
+/* texto */
+.about-text {
+  width: 50%;
+  min-width: 280px;
+}
+
+.about-text p {
+  margin-top: 10px;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.about-text p > strong {
+  font-size: 1.4rem;
+  color: var(--color-primary);
+  font-weight: bold;
+}
+
+/* lista */
+.interesse-hobbies {
+  margin-top: 20px;
+  font-size: 1.2rem;
+}
+
+.list-hobbies {
+  padding-inline: 20px;
+  font-size: 1rem;
+}
+
+.image-about img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 20px;
+  border: 5px solid var(--color-primary);
+}
+
+@media (max-width: 768px) {
+  #about {
+    flex-direction: column-reverse;
+    width: 100%;
+  }
+
+  #about .about-title {
+    margin: 0 auto;
+    width: 350px;
+    font-size: 15px;
+  }
+
+  .about-text {
+    width: 100%;
+  }
+
+  .about-text p {
+    text-align: center;
+    font-size: 15px;
+  }
+
+  .about-text p > strong {
+    font-size: 1rem;
+    color: var(--color-primary);
+  }
+
+  .interesse-hobbies {
+    text-align: center;
+  }
+
+  .list-hobbies {
+    padding-inline: 50px;
+    font-size: 15px;
+    margin-top: 10px;
+    text-align: center;
+    list-style-type: none;
+  }
+
+  .image-about img {
+    margin-top: 50px;
+  }
+}

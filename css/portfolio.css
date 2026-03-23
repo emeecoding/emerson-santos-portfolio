@@ -1,0 +1,97 @@
+#portfolio {
+  scroll-margin-top: 110px;
+  position: relative;
+  min-height: 100vh;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+#portfolio h1 {
+  font-size: var(--title);
+  text-transform: uppercase;
+  font-family: PoppinsBold;
+  color: var(--color-white);
+  background-color: var(--color-primary);
+  width: 350px;
+  text-align: center;
+  border-radius: 30px 0 30px 0;
+  padding: 10px;
+}
+
+.portfolio-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+  width: 70%;
+  margin: 60px auto;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: 0.4s;
+}
+
+/* OVERLAY */
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.card-overlay h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.card-overlay a {
+  padding: 8px 16px;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card:hover .card-overlay {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  #portfolio {
+    padding: 20px;
+    width: 100%;
+  }
+
+  #portfolio h1 {
+    width: 100%;
+    margin: 0 auto 20px;
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .portfolio-container {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+}
